@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "file": ".github/workflows/ci.yaml",
+      "rule": "missing-timeout",
+      "fingerprint": "63fca93f253bcf40",
+      "context": "11263bccd9d6dfbc",
+      "occurrence": 0,
+      "message": "\"timeout-minutes\" is not set at this job. Set it to avoid wasting runner minutes when the job hangs. Set \"default-minutes\" in the \"missing-timeout\" rule options of the configuration to turn on the --fix fix"
+    },
+    {
+      "file": ".github/workflows/ci.yaml",
+      "rule": "missing-timeout",
+      "fingerprint": "04195fbef79c2bcf",
+      "context": "b5d30b719613f50d",
+      "occurrence": 0,
+      "message": "\"timeout-minutes\" is not set at this job. Set it to avoid wasting runner minutes when the job hangs. Set \"default-minutes\" in the \"missing-timeout\" rule options of the configuration to turn on the --fix fix"
+    },
+    {
+      "file": ".github/workflows/ci.yaml",
+      "rule": "missing-timeout",
+      "fingerprint": "7f915da24540610a",
+      "context": "2fcd66cb1402c448",
+      "occurrence": 0,
+      "message": "\"timeout-minutes\" is not set at this job. Set it to avoid wasting runner minutes when the job hangs. Set \"default-minutes\" in the \"missing-timeout\" rule options of the configuration to turn on the --fix fix"
+    },
+    {
+      "file": ".github/workflows/ci.yaml",
+      "rule": "missing-timeout",
+      "fingerprint": "8f8d68189bb54893",
+      "context": "8b842327e6db34d9",
+      "occurrence": 0,
+      "message": "\"timeout-minutes\" is not set at this job. Set it to avoid wasting runner minutes when the job hangs. Set \"default-minutes\" in the \"missing-timeout\" rule options of the configuration to turn on the --fix fix"
+    },
+    {
+      "file": ".github/workflows/ci.yaml",
+      "rule": "pipeline-without-pipefail",
+      "fingerprint": "c694375561797c5e",
+      "context": "629bc2dcfaecfc1c",
+      "occurrence": 0,
+      "message": "failure of \"uv\" is hidden in the pipeline \"uv run coverage report | tee -a \\\"$GITHUB_STEP_SUMMARY\\\"\" because the default shell runs \"bash -e {0}\" without pipefail. add \"set -o pipefail\" before the pipeline or use \"shell: bash\", which runs with pipefail"
+    },
+    {
+      "file": ".github/workflows/ci.yaml",
+      "rule": "missing-timeout",
+      "fingerprint": "60117c5308348489",
+      "context": "9821d638b66dcf16",
+      "occurrence": 0,
+      "message": "\"timeout-minutes\" is not set at this job. Set it to avoid wasting runner minutes when the job hangs. Set \"default-minutes\" in the \"missing-timeout\" rule options of the configuration to turn on the --fix fix"
+    },
+    {
+      "file": ".github/workflows/codeql.yaml",
+      "rule": "concurrency-limits",
+      "fingerprint": "c41f0955d93b4ce5",
+      "context": "081b2e27040f94d3",
+      "occurrence": 0,
+      "message": "workflow has no \"concurrency:\", so every run of it executes at the same time even when a newer run supersedes the older ones. add a top-level \"concurrency:\" with a \"group:\" and \"cancel-in-progress: true\". use a group per pull request such as \"${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}\", so that a new push cancels only the older runs of the same pull request and not the runs of the others"
+    },
+    {
+      "file": ".github/workflows/codeql.yaml",
+      "rule": "missing-timeout",
+      "fingerprint": "7a59dbe617bf364f",
+      "context": "94f6b798c1d7dbca",
+      "occurrence": 0,
+      "message": "\"timeout-minutes\" is not set at this job. Set it to avoid wasting runner minutes when the job hangs. Set \"default-minutes\" in the \"missing-timeout\" rule options of the configuration to turn on the --fix fix"
+    },
+    {
+      "file": ".github/workflows/docs.yaml",
+      "rule": "missing-timeout",
+      "fingerprint": "79654f519f51860e",
+      "context": "c67d416bd2037202",
+      "occurrence": 0,
+      "message": "\"timeout-minutes\" is not set at this job. Set it to avoid wasting runner minutes when the job hangs. Set \"default-minutes\" in the \"missing-timeout\" rule options of the configuration to turn on the --fix fix"
+    },
+    {
+      "file": ".github/workflows/docs.yaml",
+      "rule": "missing-timeout",
+      "fingerprint": "9b17d853c1402625",
+      "context": "a2319cf5fc254e1e",
+      "occurrence": 0,
+      "message": "\"timeout-minutes\" is not set at this job. Set it to avoid wasting runner minutes when the job hangs. Set \"default-minutes\" in the \"missing-timeout\" rule options of the configuration to turn on the --fix fix"
+    },
+    {
+      "file": ".github/workflows/publish.yaml",
+      "rule": "missing-timeout",
+      "fingerprint": "79654f519f51860e",
+      "context": "c67d416bd2037202",
+      "occurrence": 0,
+      "message": "\"timeout-minutes\" is not set at this job. Set it to avoid wasting runner minutes when the job hangs. Set \"default-minutes\" in the \"missing-timeout\" rule options of the configuration to turn on the --fix fix"
+    },
+    {
+      "file": ".github/workflows/publish.yaml",
+      "rule": "missing-timeout",
+      "fingerprint": "6ce2beb34f373a4b",
+      "context": "77b112513fd382c9",
+      "occurrence": 0,
+      "message": "\"timeout-minutes\" is not set at this job. Set it to avoid wasting runner minutes when the job hangs. Set \"default-minutes\" in the \"missing-timeout\" rule options of the configuration to turn on the --fix fix"
+    }
+  ]
+}
